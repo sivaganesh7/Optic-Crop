@@ -329,7 +329,7 @@ This project is intended for educational and research purposes.
 
 ---
 
-## 🙏 Acknowledgements
+## Acknowledgements
 
 * Agricultural research communities for publicly available datasets.
 * The open-source Python ecosystem — [Scikit-Learn](https://scikit-learn.org/), [Flask](https://flask.palletsprojects.com/), [Pandas](https://pandas.pydata.org/).
